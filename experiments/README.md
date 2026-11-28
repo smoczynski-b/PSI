@@ -26,3 +26,10 @@ A genuine PSI falsification attempt must put a PSI-specific formal claim at risk
 PSI-TRAFFIC-EST-01 treats public communication as an observation problem. The primary measured object is traffic into the Ψ Omni public research surface, not reactions on the source platform.
 
 The protocol is fixed before adaptive optimization. Its first gate is telemetry: until traffic magnitude, time and source attribution are sufficiently observable, quantitative claims about publication effectiveness remain blocked.
+
+
+## PSI–Infinitode 2
+
+- [PSI–Infinitode 2: observation and task-memory prototype](PSI-INFINITODE-OBSERVATION-01.md)
+
+This is an experimental Windows interaction adapter. It records images and explicit readbacks; it does not automatically parse the game HUD or validate autonomous play. Local screenshots and run journals are excluded.
